@@ -25,7 +25,7 @@ WE.tileLayer('http://{s}.tile.osm.org/{z}/{x}/{y}.png', {
 }).addTo(map);
 */
 
-WE.tileLayer('http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+WE.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
   attribution: '© OpenStreetMap contributors'
 }).addTo(map);
 
